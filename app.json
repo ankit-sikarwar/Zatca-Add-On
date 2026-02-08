@@ -1,0 +1,45 @@
+{
+  "id": "e914d042-a997-4ff6-baf6-c4ee0b55874e",
+  "name": "Zatca Add on",
+  "publisher": "Adrotech",
+  "version": "1.0.0.1",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+    {
+      "id": "24572bee-420a-4110-a7a2-b1219734891c",
+      "name": "ZATCA-E-Invoice",
+      "publisher": "AdroeTech",
+      "version": "1.0.0.0"
+    },
+    {
+      "id": "f33d5a1b-58c5-455f-84e8-cf8da21715b5",
+      "name": "Adroetech",
+      "publisher": "Adroetech",
+      "version": "1.0.0.25"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "27.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50510
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": false,
+    "allowDownloadingSource": false,
+    "includeSourceInSymbolFile": false
+  },
+  "runtime": "16.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
